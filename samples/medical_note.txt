@@ -1,0 +1,7 @@
+SYNTHETIC CASE DOCUMENT
+Document Type: Medical Note
+
+Claimant Name: Jordan Miller
+Incident Date: 2026-10-15
+Injury Description: Neck and lower back pain
+Treatment: Physical therapy recommended

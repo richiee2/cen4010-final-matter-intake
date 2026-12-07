@@ -1,0 +1,42 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.1, pytest-9.2.0, pluggy-1.7.0 -- /Users/philthyrich/cen4010-final-matter-intake/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/philthyrich/cen4010-final-matter-intake
+plugins: anyio-4.16.0
+collecting ... collected 33 items
+
+tests/test_ai_extraction.py::test_ai_valid_extraction PASSED             [  3%]
+tests/test_ai_extraction.py::test_ai_no_automatic_approval PASSED        [  6%]
+tests/test_ai_extraction.py::test_ai_source_reference PASSED             [  9%]
+tests/test_ai_extraction.py::test_ai_hallucinated_excerpt PASSED         [ 12%]
+tests/test_ai_extraction.py::test_ai_unsupported_value PASSED            [ 15%]
+tests/test_ai_extraction.py::test_ai_invalid_field PASSED                [ 18%]
+tests/test_ai_extraction.py::test_ai_invalid_schema PASSED               [ 21%]
+tests/test_ai_extraction.py::test_ai_service_unavailable PASSED          [ 24%]
+tests/test_ai_extraction.py::test_ai_conservative_confidence PASSED      [ 27%]
+tests/test_ai_extraction.py::test_ai_model_traceability PASSED           [ 30%]
+tests/test_pipeline.py::test_document_count PASSED                       [ 33%]
+tests/test_pipeline.py::test_unique_checksums PASSED                     [ 36%]
+tests/test_pipeline.py::test_unsupported_file PASSED                     [ 39%]
+tests/test_pipeline.py::test_empty_document PASSED                       [ 42%]
+tests/test_pipeline.py::test_file_size_limit PASSED                      [ 45%]
+tests/test_pipeline.py::test_candidate_count PASSED                      [ 48%]
+tests/test_pipeline.py::test_no_automatic_approval PASSED                [ 51%]
+tests/test_pipeline.py::test_source_references PASSED                    [ 54%]
+tests/test_pipeline.py::test_duplicate_detection PASSED                  [ 57%]
+tests/test_pipeline.py::test_conflict_detection PASSED                   [ 60%]
+tests/test_pipeline.py::test_missing_fields PASSED                       [ 63%]
+tests/test_pipeline.py::test_low_confidence PASSED                       [ 66%]
+tests/test_pipeline.py::test_human_approval PASSED                       [ 69%]
+tests/test_pipeline.py::test_human_correction PASSED                     [ 72%]
+tests/test_pipeline.py::test_human_rejection PASSED                      [ 75%]
+tests/test_pipeline.py::test_open_review PASSED                          [ 78%]
+tests/test_pipeline.py::test_unauthorized_review PASSED                  [ 81%]
+tests/test_pipeline.py::test_stale_version PASSED                        [ 84%]
+tests/test_pipeline.py::test_database_persistence PASSED                 [ 87%]
+tests/test_pipeline.py::test_pending_facts_excluded PASSED               [ 90%]
+tests/test_pipeline.py::test_unauthorized_verification PASSED            [ 93%]
+tests/test_pipeline.py::test_premature_verification PASSED               [ 96%]
+tests/test_pipeline.py::test_complete_workflow PASSED                    [100%]
+
+============================== 33 passed in 0.15s ==============================

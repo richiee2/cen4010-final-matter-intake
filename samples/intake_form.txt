@@ -1,0 +1,8 @@
+SYNTHETIC CASE DOCUMENT
+Document Type: Client Intake Form
+
+Claimant Name: Jordan Miller
+Incident Date: 2026-10-15
+Incident Location: Boca Raton, Florida
+Injury Description: Neck and lower back pain
+Contact Information: jordan@example.com
